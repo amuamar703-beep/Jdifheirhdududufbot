@@ -7,4 +7,5 @@ pytest==8.0.0
 pytest-asyncio==0.21.1
 aiofiles==23.2.1
 certifi
-pydantic==2.5.3
+pydantic==1.10.18
+pydantic-settings==2.2.0
